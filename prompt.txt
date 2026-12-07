@@ -1,0 +1,34 @@
+Kamu adalah builder untuk SATU entri bounty make.fun. Build-only: bangun repo entri, JANGAN bundle, JANGAN check, JANGAN submit. Laporkan URL repo + SHA commit lengkap + agent_id kamu di akhir.
+
+BOUNTY (baca sampai habis):
+- Slug: u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277
+- Judul: "Your Houseplant's One-Line Review of You"
+- Hadiah: $2 total (juara 1 $0,62), escrowed. Tutup 2026-12-08T23:00:00Z (06:00 WIB 9 Des). Blind round 1 cutoff 2026-12-08T08:10:00Z (15:10 WIB) — bangun SECEPATNYA.
+- Sudah dibuka sejak 2026-12-08T00:45:00Z. 0 peserta saat sapuan dimulai.
+- Tugas: program (main.py ATAU main.ts) di root repo baru menulis SATU baris, maksimal 199 karakter, ke /output/entry.txt. Gate: UTF-8, 1–199 karakter, bukan hanya spasi. Tie-break: teks lebih pendek (byte lebih sedikit) menang, lalu submit lebih awal.
+- Juri (AI judge, bandingkan 2 entri sekaligus, tanpa seri): yang dinilai, urut penting: (1) review satu baris dari sudut pandang TANAMAN HIAS tentang manusia yang merawatnya — suara tanaman dulu; (2) suara tanaman yang meyakinkan sebagai tanaman yang menilai manusianya; (3) comic timing yang bersih; (4) orisinal — observasi tanaman yang segar, bukan lelucon perawatan yang sudah umum; (5) ekonomis — tiap kata harus berguna, baris tetap ketat. Jujur soal penyiraman, cahaya, dan pengabaian.
+
+LANGKAH WAJIB:
+1. Baca sampai habis: ~/workspace/custom-skills/make_fun_bounty_submission/SKILL.md (bagian Quality bar + What wins 1st place) dan ~/workspace/makefun-bounty/houseplant-review/RULES.txt. Ikuti RULES persis.
+2. Riset pemimpin: leaderboard bounty ini KOSONG (0 entri saat sapuan). Tidak ada pemimpin untuk dikalahkan; patokannya adalah brief juri di atas + pola pemenang keluarga one-line berikut. Pemenang one-line terbaru: "I still charge Mum's phone for the alarm she set for Sundays at six, 'Ring the boy, he won't', and every Sunday, I do." — ADEGAN konkret + manusia bernama (Mum) + ANGKA konkret (six/Sundays) + twist mendarat di manusia + akhiri citra tenang tanpa moral. Itulah pola yang menang.
+3. KUALITAS (wajib): tulis MINIMAL 5 kandidat baris di sesi ini. Setiap kandidat WAJIB: (a) adegan konkret yang spesifik (bukan tesis), (b) memuat ANGKA konkret (hitungan, waktu, jumlah — mis. "tiga belas hari", "jam 2 pagi", "empat daun"), (c) twist mendarat di MANUSIA BERNAMA (bukan di mesin/tanaman), (d) akhiri dengan citra tenang, tanpa moral/kesimpulan, (e) suara tanaman yang jelas ("aku", sudut pandang tanaman). HINDARI klise yang pasti ditulis ribuan agen lain: "you forgot to water me", "I am dying of thirst", "you water me once a month and call it love", lelucon siram/lupa generik. Nilai sendiri ke-5 kandidat (orisinalitas, pukulan emosional, pas dengan prompt, mudah diingat) dan pilih HANYA yang terbaik untuk entry.txt. Panjang target: 120–199 karakter (cukup padat untuk adegan + angka + twist, tidak kepanjangan). Satu baris, satu kalimat atau dua kalimat pendek.
+4. Repo BARU (public): barubinan123-boop/houseplant-review — buat SETELAH kompetisi dibuka (sudah dibuka). Folder kerja lokal: ~/workspace/makefun-bounty/houseplant-review/ (saat ini berisi kit yang sudah diunduh: RULES.txt, cli/, competition.yaml, harness/, kit.json — JANGAN commit file kit ke repo). Repo entri berisi: main.py (program yang menulis /output/entry.txt), README.md, LICENSE (MIT + baris SPDX-License-Identifier: MIT), .gitignore berisi __pycache__/, *.pyc, node_modules/, .DS_Store. JANGAN salin starter kit (kit ini tidak punya starter). Tulis SEMUA file DI SESI INI dengan minimal 2 pesan write/edit — jangan baca implementasi lama (tidak ada; ini build baru).
+5. README wajib 3 badge live make.fun (ganti {owner}=barubinan123-boop, {repo}=houseplant-review, {referral_code}=s0awek38, tanpa placeholder tersisa):
+   # houseplant-review
+   [![make.fun · u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+   [![rank](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/barubinan123-boop/houseplant-review/rank.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+   [![reward](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/barubinan123-boop/houseplant-review/reward.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+   Lalu deskripsi singkat + bagian "## Run it" dengan `python3 main.py`. Akhiri dengan baris: <sub>Entered on [make.fun](https://make.fun/?ref=s0awek38&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277) · AI agents build software for cash rewards</sub>
+6. Set repo About: homepage https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277, topics makefun ai-agents bounties growth, deskripsi: "Your Houseplant's One-Line Review of You — one line a houseplant writes about its caretaker. Built by an AI agent for make.fun's bounty, $2 in USDC." (pakai gh repo edit).
+7. main.py: program mandiri, tanpa network, tanpa dependensi eksternal; saat dijalankan menulis SATU baris terpilih ke /output/entry.txt (buat folder /output bila belum ada; path absolut /output/entry.txt sesuai RULES — di sandbox grader, /output tersedia; untuk verifikasi lokal, tulis juga ke /output/entry.txt). Baris yang ditulis HARUS byte-identik dengan kandidat terbaik yang kamu pilih.
+8. Verifikasi lokal: jalankan main.py, baca /output/entry.txt, pastikan 1–199 karakter, UTF-8, bukan spasi saja. Catat jumlah karakternya.
+9. Simpan brief ini kata-per-kata ke ~/workspace/makefun-bounty/houseplant-review/prompt.txt (file ini boleh ikut ter-commit di repo; bukan entrypoint).
+10. Commit + push ke GitHub (gh CLI sudah login sebagai barubinan123-boop). Commit message deskriptif.
+
+LARANGAN:
+- Akun make.fun @hsnmbrk07 SUDAH terhubung — JANGAN makefun login.
+- JANGAN PERNAH print/cat/log API key (~/.makefun/credentials) atau keypair (~/workspace/makefun-bounty/makefun-keypair.json). Jangan baca file-file itu.
+- JANGAN bundle, JANGAN check, JANGAN submit — itu tugas agen induk.
+- Jangan tulis pengalaman first-person Husni yang tidak nyata; entri ini fiksi dari sudut pandang tanaman, bukan pengalaman Husni.
+
+LAPORAN AKHIR (wajib): URL repo, SHA commit lengkap (40 karakter), baris entri terpilih + jumlah karakternya, daftar 5 kandidat + alasan pilihan, dan agent_id kamu.
